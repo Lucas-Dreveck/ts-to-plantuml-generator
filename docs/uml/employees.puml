@@ -1,0 +1,71 @@
+@startuml
+class Department {
+    +id: string
+    +name: string
+    +description: string
+    +location: string
+    +budget: number
+    +employees: Employee[]
+    +createdAt: Date
+    +updatedAt: Date
+}
+class Project {
+    +id: string
+    +name: string
+    +description: string
+    +startDate: Date
+    +endDate: Date
+    +status: string
+    +budget: number
+    +manager: Employee
+    +teamMembers: Employee[]
+    +tasks: Task[]
+    +createdAt: Date
+    +updatedAt: Date
+}
+class Task {
+    +id: string
+    +title: string
+    +description: string
+    +status: string
+    +priority: string
+    +dueDate: Date
+    +estimatedHours: number
+    +actualHours: number
+    +project: Project
+    +assignedTo: Employee
+    +createdAt: Date
+    +updatedAt: Date
+}
+class User {
+    +id: string
+    +username: string
+    +email: string
+    +password: string
+    +role: string
+    +isActive: boolean
+    +lastLoginAt: Date
+    +employee: Employee
+    +createdAt: Date
+    +updatedAt: Date
+}
+class Employee {
+    +id: string
+    +firstName: string
+    +lastName: string
+    +email: string
+    +phoneNumber: string
+    +hireDate: Date
+    +jobTitle: string
+    +salary: number
+    +department: Department
+    +user: User
+    +tasks: Task[]
+    +createdAt: Date
+    +updatedAt: Date
+}
+
+' Relationships
+Employee "*" }o-- "1" Department
+Employee "1" -- "1" User
+@enduml

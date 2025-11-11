@@ -1,0 +1,38 @@
+{
+  "name": "typescript-plantuml-generator",
+  "version": "1.1.0",
+  "description": "Automatic PlantUML diagram generation from TypeScript entity files with TypeORM relationship detection",
+  "main": "scripts/run-plantuml-generation.js",
+  "workspaces": [
+    "example-project"
+  ],
+  "scripts": {
+    "generate": "node scripts/run-plantuml-generation.js",
+    "generate:individual": "node scripts/generate-plantuml.js",
+    "generate:combined": "node scripts/generate-plantuml-combined.js",
+    "example": "cd example-project && npm run generate"
+  },
+  "keywords": [
+    "plantuml",
+    "uml",
+    "typescript",
+    "nestjs",
+    "typeorm",
+    "documentation",
+    "diagrams",
+    "entity-relationship",
+    "code-generation"
+  ],
+  "author": "Grupo 5 - Biopark",
+  "license": "MIT",
+  "devDependencies": {
+    "tplant": "^3.1.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/typescript-plantuml-generator.git"
+  }
+}
